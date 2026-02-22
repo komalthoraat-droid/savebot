@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/ai_debug.txt
+backend/ai_debug_utf8.txt
+backend/ai_log_utf8.txt
+backend/models_list.txt
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+dist/
+dist-ssr/
+*.local
+
+# System files
+.DS_Store
+Thumbs.db
